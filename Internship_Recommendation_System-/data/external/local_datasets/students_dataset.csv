@@ -1,0 +1,201 @@
+student_id,degree,branch,graduation_year,cgpa,skills,interests,projects_count,experience_months,preferred_location,preferred_work_mode,career_goal
+STU001,B.Tech,Computer Science,2027,6.81,"Data Analysis, C, PyTorch",Cloud Computing,4,1,Bengaluru,On-site,ML Engineer
+STU002,B.E.,Data Science,2028,6.24,"Power BI, Node.js, Git, Problem Solving, React",Software Development,3,0,Mumbai,Hybrid,UI/UX Designer
+STU003,B.E.,Computer Science,2027,8.01,"Power BI, CSS, PyTorch",Data Analytics,5,1,Chennai,Any,Software Developer
+STU004,B.E.,Data Science,2028,7.61,"UI/UX Design, CSS, Deep Learning, SQL",Web Development,3,0,Mumbai,Remote,ML Engineer
+STU005,B.E.,Data Science,2026,6.58,"TensorFlow, SQL, HTML, Python, PyTorch, Node.js",Software Development,5,0,Delhi,Hybrid,Cybersecurity Analyst
+STU006,B.Tech,Information Technology,2028,7.72,"Pandas, Git, TensorFlow, Django, HTML, Data Analysis, Figma",Design,3,2,Hyderabad,Any,Cybersecurity Analyst
+STU007,B.Tech,Computer Science,2028,7.34,"Python, Cloud Computing, SQL, Communication, Excel, Pandas, UI/UX Design, React",Data Analytics,1,0,Hyderabad,On-site,Software Developer
+STU008,B.Tech,Electronics,2028,9.42,"Communication, Figma, Power BI, HTML, Git, JavaScript, UI/UX Design, TensorFlow",Artificial Intelligence,2,6,Hyderabad,On-site,Frontend Developer
+STU009,B.E.,Electrical,2028,7.36,"Node.js, Excel, Deep Learning, TensorFlow, PyTorch, Java, Git, Communication",Data Analytics,1,1,Bengaluru,Remote,Frontend Developer
+STU010,B.E.,Data Science,2026,6.72,"SQL, HTML, CSS, Git, JavaScript, Pandas, Cloud Computing",Cybersecurity,1,0,Chennai,Any,Software Developer
+STU011,B.E.,Electronics,2028,9.55,"Power BI, C, Cybersecurity",Artificial Intelligence,4,0,Proddatur,Remote,ML Engineer
+STU012,B.E.,Computer Science,2027,7.07,"Java, Power BI, Machine Learning, CSS",Design,3,2,Pune,Remote,Data Analyst
+STU013,B.Tech,Information Technology,2028,9.43,"C++, Cybersecurity, TensorFlow, UI/UX Design",Web Development,1,0,Chennai,Any,UI/UX Designer
+STU014,B.E.,Computer Science,2026,7.69,"Python, C++, SQL, CSS, Flask, Pandas, Power BI",Software Development,0,1,Proddatur,Remote,Frontend Developer
+STU015,B.Tech,Electronics,2028,6.04,"Pandas, JavaScript, PyTorch",Software Development,2,2,Pune,Hybrid,Frontend Developer
+STU016,B.Tech,Computer Science,2027,6.64,"Cybersecurity, PyTorch, CSS, SQL, Excel, Pandas",Data Analytics,3,1,Pune,Remote,UI/UX Designer
+STU017,B.E.,Electronics,2026,6.63,"UI/UX Design, Java, Excel, Pandas",Data Analytics,4,3,Delhi,Remote,Cybersecurity Analyst
+STU018,B.E.,Information Technology,2028,9.44,"React, Excel, Figma, Cybersecurity, HTML, PyTorch, CSS",Web Development,4,0,Remote,Hybrid,Data Analyst
+STU019,B.E.,Electrical,2027,8.58,"Java, Machine Learning, Power BI, UI/UX Design, TensorFlow, Cybersecurity, HTML, Django",Cloud Computing,1,1,Chennai,On-site,Data Analyst
+STU020,B.E.,Computer Science,2027,8.89,"UI/UX Design, Git, SQL, Figma",Design,4,1,Mumbai,Remote,ML Engineer
+STU021,B.Tech,Data Science,2028,9.69,"Git, Data Analysis, Power BI, TensorFlow, Python, CSS, Java, Problem Solving",Design,1,2,Hyderabad,Hybrid,Frontend Developer
+STU022,B.E.,Information Technology,2028,6.13,"Data Analysis, Power BI, Cybersecurity",Data Analytics,4,2,Hyderabad,Hybrid,Frontend Developer
+STU023,B.Tech,Information Technology,2026,7.43,"Data Analysis, JavaScript, React, CSS",Software Development,1,6,Delhi,On-site,Data Analyst
+STU024,B.Tech,Electronics,2027,7.31,"C++, Figma, Excel",Cybersecurity,5,0,Pune,Any,UI/UX Designer
+STU025,B.Tech,Information Technology,2026,9.5,"Cybersecurity, Problem Solving, Cloud Computing, Machine Learning, Django, JavaScript, Figma",Data Analytics,1,1,Chennai,Any,Frontend Developer
+STU026,B.E.,Mechanical,2028,8.96,"Cloud Computing, Problem Solving, Python",Cybersecurity,1,0,Chennai,On-site,Data Analyst
+STU027,B.E.,Electronics,2028,7.57,"CSS, UI/UX Design, Java",Cloud Computing,4,2,Chennai,Remote,Software Developer
+STU028,B.Tech,Electrical,2027,7.24,"React, Git, Pandas, JavaScript",Data Analytics,2,0,Bengaluru,Remote,ML Engineer
+STU029,B.Tech,Mechanical,2026,9.61,"Figma, Power BI, SQL, Node.js",Data Analytics,4,6,Bengaluru,Hybrid,Frontend Developer
+STU030,B.E.,Information Technology,2028,7.6,"PyTorch, C, Django, React, C++, Git",Artificial Intelligence,2,1,Delhi,Hybrid,Cybersecurity Analyst
+STU031,B.E.,Computer Science,2027,9.23,"Node.js, Pandas, SQL, Cloud Computing, C++, HTML, Python",Web Development,0,0,Chennai,On-site,Data Analyst
+STU032,B.Tech,Computer Science,2027,8.76,"SQL, Java, JavaScript, CSS",Cloud Computing,2,0,Hyderabad,On-site,Software Developer
+STU033,B.Tech,Electronics,2026,8.66,"JavaScript, Excel, Power BI, HTML, C++",Software Development,4,6,Proddatur,Any,UI/UX Designer
+STU034,B.E.,Data Science,2028,7.01,"Node.js, HTML, SQL, PyTorch, Figma, Cloud Computing",Web Development,1,0,Pune,On-site,Cybersecurity Analyst
+STU035,B.E.,Electrical,2026,7.73,"Deep Learning, Django, Problem Solving, C++, UI/UX Design, CSS, Python, Machine Learning",Cybersecurity,3,6,Pune,Hybrid,Frontend Developer
+STU036,B.Tech,Electronics,2028,9.77,"UI/UX Design, Problem Solving, TensorFlow, Data Analysis",Web Development,2,1,Mumbai,Any,Data Analyst
+STU037,B.E.,Data Science,2028,8.12,"Communication, Deep Learning, Node.js",Cloud Computing,5,2,Chennai,On-site,Cybersecurity Analyst
+STU038,B.Tech,Data Science,2028,7.06,"Django, Cloud Computing, Git, HTML, Pandas, CSS",Artificial Intelligence,1,3,Chennai,On-site,Data Analyst
+STU039,B.E.,Computer Science,2028,7.57,"Power BI, Node.js, Deep Learning, Excel",Design,1,0,Chennai,On-site,Software Developer
+STU040,B.E.,Information Technology,2027,7.79,"Problem Solving, CSS, Data Analysis",Design,3,0,Mumbai,Hybrid,Cybersecurity Analyst
+STU041,B.Tech,Information Technology,2027,6.35,"C, CSS, Cloud Computing",Design,4,0,Hyderabad,Remote,UI/UX Designer
+STU042,B.E.,Electrical,2026,7.05,"Node.js, TensorFlow, Pandas, CSS, Django, PyTorch, Java, HTML",Cloud Computing,2,6,Hyderabad,On-site,ML Engineer
+STU043,B.E.,Data Science,2026,6.08,"CSS, C, Git, Cybersecurity",Web Development,4,0,Hyderabad,Remote,UI/UX Designer
+STU044,B.Tech,Information Technology,2026,7.19,"React, Data Analysis, Power BI, JavaScript",Artificial Intelligence,0,0,Pune,Any,Software Developer
+STU045,B.E.,Electrical,2027,7.6,"Java, TensorFlow, Python, Communication, HTML, PyTorch, Git, Cybersecurity",Cybersecurity,5,1,Hyderabad,Any,ML Engineer
+STU046,B.E.,Computer Science,2026,8.29,"Pandas, Machine Learning, JavaScript, Django",Web Development,3,0,Pune,On-site,ML Engineer
+STU047,B.Tech,Information Technology,2028,6.45,"PyTorch, Cybersecurity, TensorFlow",Cloud Computing,1,6,Remote,Remote,Software Developer
+STU048,B.Tech,Information Technology,2028,6.4,"Cloud Computing, Figma, SQL, Machine Learning, Django, C, TensorFlow, Excel",Data Analytics,2,6,Mumbai,Remote,Cybersecurity Analyst
+STU049,B.E.,Mechanical,2027,7.91,"PyTorch, CSS, Git, Flask",Artificial Intelligence,0,1,Pune,On-site,UI/UX Designer
+STU050,B.E.,Computer Science,2027,7.31,"CSS, Figma, Java, Cybersecurity, SQL",Data Analytics,0,2,Proddatur,Remote,Software Developer
+STU051,B.Tech,Computer Science,2026,7.15,"Figma, Cybersecurity, UI/UX Design, JavaScript, CSS, Machine Learning",Web Development,3,0,Mumbai,On-site,Software Developer
+STU052,B.Tech,Mechanical,2027,8.29,"CSS, React, SQL, Data Analysis, TensorFlow, Deep Learning",Artificial Intelligence,4,6,Hyderabad,Hybrid,Data Analyst
+STU053,B.E.,Information Technology,2027,8.24,"Power BI, Problem Solving, Data Analysis, Excel, React",Software Development,2,3,Proddatur,Hybrid,Frontend Developer
+STU054,B.Tech,Mechanical,2027,6.91,"TensorFlow, Excel, Django, SQL, C, Node.js, Python",Cloud Computing,2,3,Delhi,Any,Cybersecurity Analyst
+STU055,B.Tech,Electronics,2028,8.41,"CSS, C, Pandas, Excel, SQL",Cloud Computing,0,2,Pune,Any,UI/UX Designer
+STU056,B.Tech,Electronics,2027,9.39,"SQL, Flask, TensorFlow",Cybersecurity,3,3,Bengaluru,On-site,Frontend Developer
+STU057,B.Tech,Electrical,2028,7.5,"Communication, Cybersecurity, SQL, Power BI, JavaScript, PyTorch",Design,3,6,Delhi,Any,Data Analyst
+STU058,B.Tech,Electronics,2028,7.19,"PyTorch, HTML, Flask, Pandas, React, Excel",Cybersecurity,0,2,Delhi,Remote,Software Developer
+STU059,B.Tech,Computer Science,2028,7.23,"PyTorch, Git, Django, CSS",Software Development,5,1,Remote,Remote,Data Analyst
+STU060,B.E.,Computer Science,2026,8.82,"Data Analysis, TensorFlow, Power BI, Java",Artificial Intelligence,2,1,Pune,Hybrid,Software Developer
+STU061,B.E.,Electrical,2028,9.17,"Git, Node.js, PyTorch, Flask, JavaScript, Python",Software Development,4,0,Chennai,Hybrid,ML Engineer
+STU062,B.Tech,Mechanical,2027,8.03,"Git, UI/UX Design, Node.js, SQL, C, Figma",Design,3,0,Pune,On-site,Cybersecurity Analyst
+STU063,B.Tech,Electronics,2028,9.25,"Cloud Computing, Java, Pandas, Git, JavaScript, UI/UX Design, TensorFlow",Cybersecurity,4,3,Proddatur,Any,Software Developer
+STU064,B.Tech,Information Technology,2026,8.78,"Deep Learning, Cloud Computing, Node.js, Cybersecurity, Python, Flask, Power BI, Machine Learning",Software Development,2,3,Remote,Remote,UI/UX Designer
+STU065,B.Tech,Information Technology,2026,9.05,"Flask, Excel, PyTorch, Python, TensorFlow, Pandas",Artificial Intelligence,1,2,Hyderabad,Any,Frontend Developer
+STU066,B.Tech,Electrical,2026,8.25,"UI/UX Design, CSS, Power BI, Communication, Figma, C, Cybersecurity",Artificial Intelligence,5,0,Pune,Hybrid,ML Engineer
+STU067,B.E.,Electronics,2028,7.05,"PyTorch, Excel, Python",Artificial Intelligence,4,0,Chennai,Remote,Frontend Developer
+STU068,B.E.,Electronics,2028,9.96,"Django, UI/UX Design, Problem Solving, Flask, Excel, React, C, Cybersecurity",Design,5,0,Bengaluru,On-site,Data Analyst
+STU069,B.Tech,Mechanical,2027,9.28,"Figma, TensorFlow, PyTorch, Python, Pandas, Cybersecurity, CSS",Artificial Intelligence,1,0,Delhi,On-site,UI/UX Designer
+STU070,B.Tech,Data Science,2026,9.13,"CSS, SQL, React, Problem Solving, Communication, Cloud Computing, Power BI",Cybersecurity,5,6,Bengaluru,Any,Cybersecurity Analyst
+STU071,B.E.,Data Science,2027,8.65,"C++, TensorFlow, Git, Communication, Python, Pandas, Node.js",Cybersecurity,0,0,Hyderabad,Remote,ML Engineer
+STU072,B.Tech,Electronics,2026,6.8,"SQL, Power BI, UI/UX Design, Excel, Flask, HTML, Node.js, Communication",Artificial Intelligence,0,0,Proddatur,Remote,UI/UX Designer
+STU073,B.E.,Computer Science,2026,6.12,"TensorFlow, Node.js, Machine Learning, Java",Cybersecurity,4,0,Bengaluru,Any,Frontend Developer
+STU074,B.Tech,Data Science,2027,9.33,"HTML, Communication, CSS, Figma, TensorFlow, Problem Solving",Cloud Computing,4,0,Hyderabad,Remote,ML Engineer
+STU075,B.Tech,Data Science,2028,7.87,"Communication, Flask, UI/UX Design, Deep Learning",Data Analytics,0,0,Remote,Remote,ML Engineer
+STU076,B.E.,Electrical,2027,6.53,"Flask, C++, Excel, Figma, Pandas, Cloud Computing, CSS",Design,0,2,Chennai,Remote,Frontend Developer
+STU077,B.E.,Electronics,2027,6.87,"C++, PyTorch, Java, Node.js, CSS, TensorFlow, JavaScript",Cloud Computing,4,1,Chennai,On-site,Data Analyst
+STU078,B.Tech,Electronics,2026,8.63,"Flask, Git, Python, C, CSS, Power BI, Machine Learning",Data Analytics,1,1,Hyderabad,Remote,Frontend Developer
+STU079,B.Tech,Mechanical,2027,8.28,"PyTorch, Data Analysis, React, Python",Artificial Intelligence,5,0,Pune,Any,Cybersecurity Analyst
+STU080,B.E.,Information Technology,2028,7.23,"Python, HTML, Power BI, Machine Learning, React, Pandas",Data Analytics,2,0,Remote,On-site,UI/UX Designer
+STU081,B.E.,Electronics,2027,8.72,"Django, Problem Solving, Cybersecurity",Web Development,3,6,Mumbai,Hybrid,Software Developer
+STU082,B.E.,Electronics,2028,7.6,"Django, UI/UX Design, PyTorch, Git, React",Web Development,1,0,Pune,Any,Software Developer
+STU083,B.E.,Electronics,2028,6.29,"Pandas, Cloud Computing, PyTorch, Figma, Excel, Communication",Data Analytics,4,0,Proddatur,Hybrid,Frontend Developer
+STU084,B.E.,Mechanical,2028,6.52,"Java, SQL, CSS, Figma, Communication, Pandas, Power BI, Node.js",Artificial Intelligence,3,1,Bengaluru,Any,UI/UX Designer
+STU085,B.Tech,Mechanical,2028,8.41,"TensorFlow, CSS, JavaScript, Data Analysis, Pandas, Figma, UI/UX Design",Cybersecurity,4,0,Pune,On-site,UI/UX Designer
+STU086,B.Tech,Electronics,2027,6.05,"Git, Pandas, Problem Solving, Communication, PyTorch, Cybersecurity, Django, Figma",Software Development,1,0,Chennai,Remote,UI/UX Designer
+STU087,B.Tech,Mechanical,2028,8.98,"Figma, Cybersecurity, React, C++, Deep Learning",Cloud Computing,4,0,Chennai,Hybrid,ML Engineer
+STU088,B.E.,Computer Science,2028,9.92,"Python, C, Machine Learning",Cybersecurity,3,1,Chennai,Remote,Data Analyst
+STU089,B.E.,Computer Science,2026,6.82,"Node.js, Flask, React, Java, Machine Learning, UI/UX Design, C, JavaScript",Cloud Computing,4,1,Delhi,Hybrid,Cybersecurity Analyst
+STU090,B.E.,Data Science,2027,7.19,"Git, HTML, Java, UI/UX Design, Figma, Problem Solving, TensorFlow",Cybersecurity,5,3,Chennai,On-site,Software Developer
+STU091,B.Tech,Information Technology,2027,9.33,"Figma, Django, Node.js, HTML, Java",Software Development,4,1,Remote,Any,UI/UX Designer
+STU092,B.E.,Information Technology,2028,9.76,"Figma, SQL, Problem Solving",Cloud Computing,4,6,Hyderabad,On-site,ML Engineer
+STU093,B.Tech,Electrical,2028,7.63,"HTML, Python, C, Git, Flask, Data Analysis, React",Software Development,4,1,Delhi,Any,Frontend Developer
+STU094,B.E.,Electronics,2026,8.84,"Excel, Node.js, Power BI, Machine Learning, Python, Cybersecurity, React, Flask",Data Analytics,1,0,Pune,Any,Cybersecurity Analyst
+STU095,B.E.,Information Technology,2028,6.68,"Deep Learning, Pandas, C++, Python, Java, Git, Flask",Artificial Intelligence,2,0,Pune,Any,Software Developer
+STU096,B.Tech,Mechanical,2026,8.06,"Power BI, Flask, CSS, Java, HTML, Deep Learning, Figma",Web Development,1,1,Hyderabad,Hybrid,Data Analyst
+STU097,B.Tech,Electronics,2027,7.73,"CSS, Cloud Computing, Machine Learning, Power BI, SQL, PyTorch, Excel, Problem Solving",Artificial Intelligence,5,2,Remote,Hybrid,Frontend Developer
+STU098,B.E.,Electronics,2026,9.11,"C, Python, Django, Cybersecurity, Git",Design,0,6,Proddatur,Remote,Cybersecurity Analyst
+STU099,B.E.,Computer Science,2027,7.41,"Power BI, Data Analysis, C, Git, Django, React, CSS",Web Development,2,0,Bengaluru,On-site,UI/UX Designer
+STU100,B.Tech,Data Science,2028,9.23,"Data Analysis, Problem Solving, Excel",Data Analytics,3,0,Mumbai,Any,Cybersecurity Analyst
+STU101,B.Tech,Data Science,2027,9.29,"React, Figma, Flask, C++, Pandas",Software Development,0,0,Hyderabad,Hybrid,Software Developer
+STU102,B.Tech,Information Technology,2026,9.22,"Machine Learning, Deep Learning, Cybersecurity, C++, Problem Solving, SQL, Python, React",Software Development,5,0,Remote,Any,Frontend Developer
+STU103,B.E.,Data Science,2028,8.97,"Excel, Java, React, Communication, Data Analysis, Problem Solving, Flask, Pandas",Cybersecurity,3,2,Hyderabad,Hybrid,ML Engineer
+STU104,B.E.,Electronics,2028,7.75,"CSS, Figma, Django, Deep Learning, C",Design,1,6,Pune,Hybrid,Data Analyst
+STU105,B.E.,Computer Science,2028,9.63,"TensorFlow, HTML, JavaScript, Java, Power BI, Figma, PyTorch, Machine Learning",Software Development,3,1,Hyderabad,Any,Software Developer
+STU106,B.Tech,Mechanical,2028,9.29,"CSS, Java, Flask, Django, C++, Figma, Power BI",Cybersecurity,2,6,Pune,Remote,Software Developer
+STU107,B.E.,Computer Science,2026,7.34,"Flask, HTML, Cloud Computing, Pandas",Data Analytics,4,0,Hyderabad,On-site,Frontend Developer
+STU108,B.E.,Computer Science,2027,9.98,"React, CSS, Flask, C++, Excel, Figma",Cloud Computing,5,3,Chennai,Hybrid,Software Developer
+STU109,B.E.,Electrical,2027,7.45,"React, Figma, Git, Flask, Python",Data Analytics,2,1,Hyderabad,Hybrid,Cybersecurity Analyst
+STU110,B.E.,Data Science,2026,9.29,"C, PyTorch, Power BI, Machine Learning",Design,2,3,Pune,On-site,ML Engineer
+STU111,B.Tech,Electronics,2028,9.04,"Cloud Computing, Pandas, TensorFlow, HTML, Power BI, CSS",Artificial Intelligence,0,0,Pune,Remote,Frontend Developer
+STU112,B.E.,Mechanical,2027,6.02,"Pandas, C, Excel, Problem Solving, Machine Learning, Python, HTML, Data Analysis",Artificial Intelligence,4,1,Hyderabad,On-site,Software Developer
+STU113,B.Tech,Electronics,2026,6.52,"React, Java, Pandas, Power BI, Cybersecurity, TensorFlow",Design,5,0,Remote,On-site,Software Developer
+STU114,B.Tech,Information Technology,2026,9.22,"Problem Solving, UI/UX Design, C++, Python, JavaScript, Cloud Computing, Java",Web Development,5,0,Chennai,On-site,Frontend Developer
+STU115,B.Tech,Data Science,2026,9.07,"Figma, SQL, Deep Learning",Artificial Intelligence,2,2,Proddatur,On-site,Frontend Developer
+STU116,B.Tech,Electrical,2026,6.2,"UI/UX Design, Node.js, Cybersecurity",Cybersecurity,4,1,Hyderabad,Hybrid,ML Engineer
+STU117,B.E.,Electronics,2028,8.36,"Cybersecurity, Git, Machine Learning, Flask, Deep Learning",Web Development,0,0,Mumbai,On-site,Cybersecurity Analyst
+STU118,B.Tech,Data Science,2028,6.48,"Deep Learning, React, Communication, C, C++",Design,4,1,Delhi,On-site,UI/UX Designer
+STU119,B.E.,Electrical,2026,9.47,"Machine Learning, Cybersecurity, Power BI, Deep Learning",Design,5,0,Chennai,Remote,ML Engineer
+STU120,B.Tech,Electrical,2026,9.24,"Git, Java, Deep Learning, Django, TensorFlow, Pandas, Python",Cloud Computing,1,0,Remote,Remote,ML Engineer
+STU121,B.Tech,Electrical,2027,6.06,"Machine Learning, PyTorch, Node.js",Web Development,2,6,Bengaluru,On-site,UI/UX Designer
+STU122,B.Tech,Computer Science,2027,6.92,"Python, C, Data Analysis, JavaScript, Flask",Cybersecurity,5,0,Remote,Any,Software Developer
+STU123,B.Tech,Electronics,2026,6.72,"TensorFlow, Java, Data Analysis, Communication, PyTorch",Data Analytics,0,0,Pune,On-site,Data Analyst
+STU124,B.E.,Information Technology,2026,8.72,"UI/UX Design, SQL, Java, Django, Pandas, Cloud Computing",Data Analytics,5,1,Hyderabad,On-site,Cybersecurity Analyst
+STU125,B.E.,Electrical,2028,9.75,"C++, UI/UX Design, Excel, C, Node.js, Communication",Cloud Computing,5,1,Pune,Any,Data Analyst
+STU126,B.E.,Electronics,2028,8.68,"C++, Problem Solving, React, JavaScript, Deep Learning, Figma",Artificial Intelligence,3,2,Hyderabad,On-site,Cybersecurity Analyst
+STU127,B.E.,Data Science,2026,8.17,"Java, Power BI, CSS, React, Django, Git",Web Development,0,6,Bengaluru,Hybrid,Frontend Developer
+STU128,B.E.,Information Technology,2026,6.76,"Figma, Data Analysis, TensorFlow",Cloud Computing,1,3,Proddatur,Hybrid,Cybersecurity Analyst
+STU129,B.E.,Computer Science,2026,9.47,"JavaScript, UI/UX Design, Pandas, Machine Learning",Web Development,2,0,Chennai,Any,ML Engineer
+STU130,B.E.,Electrical,2026,8.49,"Figma, UI/UX Design, Node.js, CSS, SQL, Excel",Cybersecurity,1,0,Delhi,Hybrid,Software Developer
+STU131,B.Tech,Electronics,2028,9.97,"React, Flask, CSS, Python",Software Development,3,2,Pune,Hybrid,Frontend Developer
+STU132,B.Tech,Mechanical,2026,9.2,"SQL, Machine Learning, HTML, JavaScript, Cloud Computing, Git, C",Artificial Intelligence,2,6,Delhi,Remote,Data Analyst
+STU133,B.E.,Electronics,2027,8.27,"Django, Deep Learning, HTML, Pandas, Java",Design,4,0,Pune,Hybrid,Software Developer
+STU134,B.E.,Electronics,2026,6.85,"Python, Django, Cybersecurity",Web Development,1,6,Remote,Hybrid,Frontend Developer
+STU135,B.E.,Data Science,2028,8.8,"PyTorch, Cybersecurity, Cloud Computing, JavaScript, Excel, C",Software Development,3,1,Mumbai,Any,Software Developer
+STU136,B.E.,Computer Science,2027,8.46,"Python, JavaScript, Problem Solving, Data Analysis, Java, React",Web Development,4,2,Mumbai,Hybrid,Cybersecurity Analyst
+STU137,B.E.,Data Science,2027,8.91,"C, Excel, Cybersecurity, Java, Node.js",Web Development,3,0,Hyderabad,Any,ML Engineer
+STU138,B.E.,Mechanical,2026,9.37,"Communication, CSS, TensorFlow, PyTorch, HTML",Artificial Intelligence,1,0,Hyderabad,Hybrid,Cybersecurity Analyst
+STU139,B.E.,Electronics,2027,8.92,"JavaScript, Cloud Computing, Communication, Flask, Data Analysis, Node.js",Data Analytics,4,1,Mumbai,On-site,UI/UX Designer
+STU140,B.E.,Data Science,2028,9.35,"Node.js, UI/UX Design, JavaScript, C++, Communication, Power BI",Cybersecurity,2,6,Bengaluru,On-site,UI/UX Designer
+STU141,B.E.,Mechanical,2028,9.2,"Communication, TensorFlow, Java, UI/UX Design, Figma, Deep Learning, Flask, Python",Web Development,1,6,Remote,Any,Data Analyst
+STU142,B.E.,Electrical,2026,6.52,"HTML, Excel, React, UI/UX Design",Web Development,5,2,Bengaluru,Remote,Data Analyst
+STU143,B.Tech,Information Technology,2028,7.8,"Machine Learning, Problem Solving, Deep Learning, React, SQL, Python, Flask",Cybersecurity,5,0,Chennai,Hybrid,UI/UX Designer
+STU144,B.E.,Electrical,2028,7.84,"Django, Machine Learning, Git, Cloud Computing, CSS, Node.js, Cybersecurity",Design,5,1,Bengaluru,Hybrid,Frontend Developer
+STU145,B.E.,Computer Science,2027,8.63,"PyTorch, Communication, Node.js, Problem Solving",Cloud Computing,2,0,Remote,Remote,ML Engineer
+STU146,B.E.,Electronics,2027,8.99,"C, Excel, JavaScript, Django, SQL, UI/UX Design, Node.js, Data Analysis",Design,4,2,Mumbai,Any,Software Developer
+STU147,B.E.,Information Technology,2028,8.17,"Deep Learning, Communication, TensorFlow, Flask, PyTorch, Figma, SQL, UI/UX Design",Software Development,4,6,Proddatur,Hybrid,Frontend Developer
+STU148,B.Tech,Electrical,2026,7.54,"Cloud Computing, C++, Java, Problem Solving, Power BI, UI/UX Design",Web Development,0,0,Remote,On-site,Data Analyst
+STU149,B.E.,Electronics,2027,8.66,"Excel, PyTorch, Flask, Communication, TensorFlow",Design,3,0,Delhi,On-site,ML Engineer
+STU150,B.E.,Computer Science,2026,6.21,"C++, CSS, SQL, Git, TensorFlow",Design,3,0,Remote,Hybrid,Data Analyst
+STU151,B.Tech,Information Technology,2026,9.57,"Java, Data Analysis, C, TensorFlow, Pandas, Cloud Computing, SQL, Deep Learning",Cloud Computing,2,0,Bengaluru,Any,Data Analyst
+STU152,B.Tech,Information Technology,2028,7.63,"HTML, Cloud Computing, Cybersecurity",Design,3,0,Pune,On-site,ML Engineer
+STU153,B.Tech,Information Technology,2027,6.78,"Excel, C, PyTorch",Design,2,6,Mumbai,Hybrid,Frontend Developer
+STU154,B.Tech,Computer Science,2028,9.11,"Node.js, TensorFlow, Java, CSS, Power BI, Deep Learning, Django",Data Analytics,5,0,Pune,On-site,Cybersecurity Analyst
+STU155,B.E.,Mechanical,2027,9.47,"Python, UI/UX Design, Power BI, TensorFlow, Node.js, C, Figma",Cloud Computing,4,1,Chennai,On-site,Data Analyst
+STU156,B.E.,Electrical,2028,7.08,"Problem Solving, SQL, C++, JavaScript",Software Development,2,0,Hyderabad,Any,Frontend Developer
+STU157,B.Tech,Mechanical,2027,7.99,"Power BI, Pandas, Django, Git, Machine Learning",Cybersecurity,1,2,Mumbai,Remote,Data Analyst
+STU158,B.Tech,Information Technology,2028,8.47,"Cybersecurity, Node.js, Power BI, Problem Solving, Java, HTML, TensorFlow",Data Analytics,1,3,Hyderabad,Hybrid,Software Developer
+STU159,B.E.,Mechanical,2026,7.87,"Communication, Figma, Power BI, HTML, Deep Learning",Cloud Computing,2,0,Hyderabad,Hybrid,Software Developer
+STU160,B.E.,Electrical,2027,8.44,"Excel, PyTorch, Flask, Cloud Computing, Git, Machine Learning, Problem Solving",Software Development,5,0,Bengaluru,Any,Cybersecurity Analyst
+STU161,B.Tech,Mechanical,2028,9.02,"Flask, Communication, Excel, CSS, JavaScript",Web Development,4,0,Remote,On-site,Software Developer
+STU162,B.Tech,Data Science,2028,7.44,"TensorFlow, CSS, React, Node.js, Power BI, Cloud Computing, Cybersecurity",Design,3,3,Mumbai,Hybrid,ML Engineer
+STU163,B.E.,Information Technology,2028,6.01,"Cybersecurity, Git, Machine Learning, Communication, JavaScript, C++",Artificial Intelligence,1,6,Pune,Remote,Data Analyst
+STU164,B.Tech,Electrical,2028,8.0,"Cloud Computing, Communication, Power BI",Data Analytics,1,1,Delhi,On-site,UI/UX Designer
+STU165,B.Tech,Electrical,2026,6.94,"TensorFlow, Figma, Problem Solving, UI/UX Design, Cybersecurity",Artificial Intelligence,5,0,Pune,Any,Software Developer
+STU166,B.Tech,Electrical,2028,9.31,"Figma, Communication, UI/UX Design, Python, HTML, CSS",Software Development,0,3,Remote,On-site,Data Analyst
+STU167,B.E.,Electrical,2028,7.29,"Problem Solving, Node.js, Cloud Computing, PyTorch, Java, Flask, Cybersecurity, SQL",Data Analytics,0,3,Proddatur,Any,ML Engineer
+STU168,B.Tech,Electrical,2028,6.84,"Deep Learning, JavaScript, UI/UX Design, Communication, C",Design,0,0,Bengaluru,On-site,ML Engineer
+STU169,B.E.,Information Technology,2027,9.31,"Java, Problem Solving, UI/UX Design, Machine Learning, Data Analysis, Communication, Figma",Web Development,4,0,Proddatur,Any,Frontend Developer
+STU170,B.Tech,Information Technology,2028,7.6,"Python, HTML, Cybersecurity, Flask, Git, Pandas, C",Software Development,1,0,Hyderabad,On-site,Cybersecurity Analyst
+STU171,B.Tech,Mechanical,2028,9.16,"Problem Solving, Cloud Computing, C++",Design,5,1,Bengaluru,Hybrid,Software Developer
+STU172,B.Tech,Electrical,2028,6.53,"Cybersecurity, Git, Python, Pandas, Excel, Figma, Java, C++",Artificial Intelligence,1,2,Chennai,Any,UI/UX Designer
+STU173,B.E.,Mechanical,2027,9.69,"React, Cybersecurity, SQL, Django, Communication, Flask, TensorFlow",Web Development,5,0,Hyderabad,Any,ML Engineer
+STU174,B.Tech,Information Technology,2027,7.42,"PyTorch, Communication, Figma, TensorFlow, Cloud Computing",Artificial Intelligence,0,6,Proddatur,Any,Frontend Developer
+STU175,B.E.,Data Science,2026,8.73,"C++, Power BI, CSS, Flask, JavaScript, Cybersecurity, Deep Learning, Node.js",Cloud Computing,2,1,Hyderabad,On-site,Frontend Developer
+STU176,B.E.,Data Science,2027,7.05,"C, Communication, Git, Figma, Excel, Flask, React, Cloud Computing",Data Analytics,2,2,Pune,Remote,Software Developer
+STU177,B.Tech,Information Technology,2026,9.91,"C, Machine Learning, Git, Java, Node.js",Cloud Computing,2,6,Hyderabad,Hybrid,ML Engineer
+STU178,B.Tech,Data Science,2026,8.33,"PyTorch, C++, Deep Learning, Node.js, Pandas, Problem Solving, Figma",Artificial Intelligence,3,2,Proddatur,Remote,Frontend Developer
+STU179,B.E.,Electronics,2027,8.05,"Node.js, Machine Learning, Cloud Computing, Power BI",Data Analytics,3,1,Mumbai,Remote,Frontend Developer
+STU180,B.Tech,Information Technology,2028,7.28,"Excel, TensorFlow, Machine Learning, Python, C, Cloud Computing",Web Development,3,2,Pune,Remote,Data Analyst
+STU181,B.E.,Information Technology,2026,8.04,"Git, Data Analysis, PyTorch, Django, CSS, Figma, HTML",Design,5,0,Hyderabad,Hybrid,UI/UX Designer
+STU182,B.E.,Data Science,2026,9.98,"Deep Learning, Problem Solving, Data Analysis",Web Development,1,0,Mumbai,Remote,ML Engineer
+STU183,B.E.,Electrical,2026,9.79,"Data Analysis, C, Problem Solving, Cybersecurity, Node.js, SQL, Power BI, React",Web Development,2,0,Remote,Any,Cybersecurity Analyst
+STU184,B.E.,Mechanical,2027,8.6,"Pandas, CSS, Excel, C++, Data Analysis",Cybersecurity,3,0,Bengaluru,Any,Software Developer
+STU185,B.Tech,Electrical,2028,8.21,"Python, Deep Learning, Cybersecurity, CSS, Excel, C",Cybersecurity,2,0,Pune,On-site,Data Analyst
+STU186,B.Tech,Data Science,2027,9.24,"Git, Pandas, Django, Java, Power BI, UI/UX Design, SQL, Problem Solving",Data Analytics,0,3,Chennai,Hybrid,UI/UX Designer
+STU187,B.Tech,Electrical,2028,7.39,"Machine Learning, Flask, Node.js, React, JavaScript, Python",Cybersecurity,0,2,Remote,Hybrid,Software Developer
+STU188,B.E.,Electrical,2027,7.74,"JavaScript, TensorFlow, Pandas, PyTorch, Excel, C++, Figma",Software Development,0,0,Delhi,Any,Frontend Developer
+STU189,B.Tech,Information Technology,2028,8.8,"CSS, Cloud Computing, Java, HTML, Cybersecurity",Web Development,2,2,Hyderabad,Remote,Frontend Developer
+STU190,B.Tech,Computer Science,2027,9.46,"PyTorch, TensorFlow, Problem Solving, React, Cloud Computing, Git, Data Analysis, Figma",Design,0,0,Chennai,On-site,Data Analyst
+STU191,B.Tech,Information Technology,2027,6.25,"C++, SQL, Machine Learning, Python, Figma, CSS",Data Analytics,3,0,Remote,On-site,Frontend Developer
+STU192,B.E.,Information Technology,2027,6.87,"Cybersecurity, Java, C++, Problem Solving, Pandas, React",Design,4,6,Delhi,Any,UI/UX Designer
+STU193,B.E.,Electronics,2026,7.19,"Deep Learning, Data Analysis, UI/UX Design, CSS, Node.js, Excel, Git, PyTorch",Software Development,0,0,Delhi,Remote,Frontend Developer
+STU194,B.E.,Electrical,2026,6.72,"Cloud Computing, Deep Learning, Cybersecurity, C, JavaScript, SQL, Machine Learning, Flask",Design,1,2,Hyderabad,On-site,ML Engineer
+STU195,B.E.,Electrical,2028,8.96,"React, C, SQL, Data Analysis",Software Development,2,3,Proddatur,On-site,UI/UX Designer
+STU196,B.E.,Data Science,2028,7.83,"HTML, Data Analysis, C, C++",Design,3,2,Delhi,Hybrid,Software Developer
+STU197,B.E.,Electronics,2026,7.76,"Django, Python, Machine Learning, UI/UX Design",Cybersecurity,3,1,Bengaluru,Hybrid,Software Developer
+STU198,B.E.,Information Technology,2026,7.25,"Communication, Cloud Computing, Data Analysis, Cybersecurity, Java, Django, C++, Problem Solving",Design,0,0,Bengaluru,Remote,Data Analyst
+STU199,B.Tech,Computer Science,2027,9.19,"TensorFlow, Git, Problem Solving, CSS",Software Development,4,1,Bengaluru,Remote,UI/UX Designer
+STU200,B.E.,Computer Science,2027,8.57,"Pandas, Node.js, Communication, Deep Learning, TensorFlow, Machine Learning, HTML, Excel",Cybersecurity,0,0,Remote,Hybrid,Frontend Developer
