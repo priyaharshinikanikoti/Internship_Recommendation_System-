@@ -84,6 +84,12 @@ Searched official government open-data portal (data.gov.in/GODL + NCS catalog), 
 
 See `p04_authorised_source_shortlist.csv` and `source_permission_verification_report_p04_authorised_source_search.md`.
 
+## Permission pathway & feasibility assessment (2026-12-23)
+- Documented official contact/permission channels (no contact made): Internshala/SEPL contact page (university.relations@internshala.com, vikram@internshala.com; postal address Gurugram) and ToS-required "prior written consent + separate formal agreement" for extraction/ML; AICTE portal helpdesk/terms contact (internship@aicte-india.org, 011-29581423, portal footer address).
+- Prepared **draft-only** permission requests (not sent): `data/phase2/governance/permission_request_drafts/P04_AICTE_permission_request_draft.md`, `data/phase2/governance/permission_request_drafts/P04_Internshala_SEPL_permission_request_draft.md`.
+- Assessed institutional feasibility: voluntary student-profile/resume collection (P07) is the lowest-risk lawful pilot *after* ethics/IRB + DPDP consent; internship listing side remains blocked without source-owner written permission/authorised export. No compliant bulk route approved.
+- Report: `data/phase2/governance/source_owner_permission_pathway_p04.md`.
+
 ## Conclusion
 - Verified permissions: **NONE**.
 - Conditionally permissible but not cleared: **NONE for collection** (D07/D10 require further verification and are not approved).
