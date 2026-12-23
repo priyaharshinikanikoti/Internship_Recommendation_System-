@@ -74,6 +74,16 @@ Reviewed candidate Indian-internship-related datasets on Kaggle/HF and checked d
 - Observation: inspected NCS catalog is aggregate employment statistics, not internship listings with required fields. No specific GODL-licensed Indian internship listing dataset identified.
 - Verdict: **NOT APPROVED**. No suitable dataset identified; any future candidate requires per-dataset GODL/licence + provenance + field verification.
 
+## Additional authorised-source search (2026-12-23)
+Searched official government open-data portal (data.gov.in/GODL + NCS catalog), academic research repository (IEEE DataPort), and new Kaggle candidates not in prior 10. No downloads/scraping.
+
+- IEEE DataPort "Internship Cohort Dataset 2026" (DOI 10.21227/tsc7-8587, CC BY 4.0, 721 anonymised cohort records): licence permits reuse with attribution, but dataset is NOT internship-listing/Phase-2-field-suitable (missing title/company/description/skills text/eligibility/stipend/deadline; cohort metadata only). Login required; provider withheld; not downloaded. => conditionally authorised by licence but NOT USABLE / NOT APPROVED for Phase 2.
+- data.gov.in/GODL: framework allows reuse for specific GODL-licensed datasets with attribution/exemptions; no matching Indian internship-listing dataset with required fields identified (NCS/INSPIRE are aggregate stats). => no conclusive matching dataset.
+- AICTE portal: official but Terms prohibit automated collection/reuse without permission (P03). New Kaggle dataset scraped from AICTE portal is NOT authorised.
+- New Kaggle Internshala-scraped candidate: P01 conflict; NOT authorised.
+
+See `p04_authorised_source_shortlist.csv` and `source_permission_verification_report_p04_authorised_source_search.md`.
+
 ## Conclusion
 - Verified permissions: **NONE**.
 - Conditionally permissible but not cleared: **NONE for collection** (D07/D10 require further verification and are not approved).
