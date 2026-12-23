@@ -1,30 +1,81 @@
-# P04 — Licensed academic / public datasets (Kaggle / Hugging Face): authoritative policy evidence
+# P04 — Dataset-Specific Licence and Provenance Verification (Kaggle/HF/public datasets)
 
-Checked: 2026-12-22. Verification status: **NOT_VERIFIED**. Collection allowed: **NO**.
-No specific candidate dataset has been selected or its licence read and archived; platform policy frameworks only.
+Checked: 2026-12-23. Verification status: **NOT_VERIFIED**. Collection allowed: **NO**.
+No dataset downloaded, scraped, collected, modified, or used for training. Platform access was not treated as permission.
 
-## Official URLs
-- https://www.kaggle.com/terms/ — Kaggle Terms of Use (effective 22 June 2025; official indexed text; direct GET HTTP 200 returns client-rendered shell)
-- https://www.kaggle.com/page/license-disclaimer — Kaggle License Disclaimer (official indexed text)
-- https://www.kaggle.com/docs/datasets — Kaggle Datasets documentation / licence options (official indexed text)
-- https://huggingface.co/terms-of-service — Hugging Face Terms of Service (effective 15 September 2022; direct fetch HTTP 200, verified text)
-- https://huggingface.co/docs/hub/repositories-licenses — Hugging Face repository licences documentation (official indexed text)
-- https://huggingface.co/docs/hub/datasets-cards — Hugging Face Dataset Cards documentation (official indexed text)
+## Scope
+Reviewed candidate Indian-internship-related datasets on Kaggle/HF and checked data.gov.in for a matching GODL internship-listing dataset. Only metadata/dataset cards/official licence pages were inspected.
 
-## Verified clauses (short verbatim excerpts)
-1. Kaggle Terms of Use ("Additional restrictions" / "What are my rights in Kaggle?"):
-   > "You will not... 'Crawls,' 'scrapes,' or 'spiders' any page, data, or portion of or relating to the Services or Content (through use of manual or automated means); Copies or stores any significant portion of the Content... The Services may allow you to copy or download certain Content; please remember that just because this functionality exists, doesn't mean that all the restrictions above don't apply". Use of the Services is limited to internal, personal, non-commercial use.
-2. Kaggle License Disclaimer:
-   > "Our sorting tools are meant to be a jumping-off point for you to do your own research, not a final word on whether your use is compatible with a particular license. It is your responsibility alone to read the license and follow it."
-3. Hugging Face Terms of Service:
-   > "When Content contains notice of a reasonable and customary license, (such as an open source license) such Content is intended to remain under the terms of such license when further accessed, distributed, or used. ... Any Content you download, access or use from us or another User, is at your own risk and subject to these Terms and/or the terms accompanying such Content."
+## Official policy/licence references (reviewed)
+- Kaggle Terms of Use: https://www.kaggle.com/terms/ (effective 2025-06-22; official text previously reviewed) — prohibits crawling/scraping/spidering and copying/storing significant Content; internal personal non-commercial use limits.
+- Kaggle License Disclaimer: https://www.kaggle.com/page/license-disclaimer/ — user responsible for dataset licence compliance.
+- Kaggle Datasets docs: https://www.kaggle.com/docs/datasets
+- Hugging Face Terms of Service: https://huggingface.co/terms-of-service (direct fetch 200)
+- Hugging Face repository licences: https://huggingface.co/docs/hub/repositories-licenses
+- Internshala Terms: https://internshala.com/terms/ (P01 blocker; prohibits scraping/ML training/dataset compilation without SEPL written consent + formal agreement)
+- Internshala robots.txt: https://internshala.com/robots.txt (P01 blocker)
+- ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/ (direct fetch 200)
+- CC0 1.0 legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode.en (direct fetch 200)
+- CC BY 4.0 legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en (direct fetch 200)
+- data.gov.in/GODL: https://www.data.gov.in/Godl (official page; GODL only applies to datasets actually licensed under it)
 
-## Effect
-- Research / storage / ML-DL use: **CONDITIONAL** on the individual dataset's declared licence (e.g. CC0, CC BY, CC BY-NC permit research subject to attribution; CC BY-ND, "Other", gated or missing licences may restrict). Platform terms alone grant no reuse rights.
-- Automated access: **PROHIBITED on Kaggle** (crawling/scraping/spidering by manual or automated means); only normal download functionality subject to licence. Hugging Face governed by ToS plus repository licence; no general scraping permission verified.
+## Dataset-specific checks (metadata/page review only)
 
-## Written permission / institutional approval required
-Not required for openly licensed datasets whose terms are fully satisfied; required where the licence is "Other", missing, gated, or underlying source content retains third-party rights. Institutional ethics review if any personal data is included.
+### P04-D01 Kaggle jayaantanaath/internship-opportunities-in-india-2025 (MIT)
+- Official page: https://www.kaggle.com/datasets/jayaantanaath/internship-opportunities-in-india-2025
+- Claimed provenance: "collected from Internshala (2025) using web scraping techniques" (dataset description).
+- Verdict: **NOT APPROVED**. Internshala-scraped provenance conflicts with P01 (SEPL consent+agreement required; robots disallow). MIT does not cure upstream source-ToS/third-party rights issues.
 
-## Remaining uncertainties
-No specific dataset selected or licence verified; genuine Indian internship coverage, verifiable source links, and absence of formula-generated or scraped-in-violation content remain unchecked. A second-person-reviewed dataset licence and provenance record is mandatory before any download.
+### P04-D02 Kaggle everydaycodings/internship-opportunities-dataset (CC0)
+- Official page: https://www.kaggle.com/datasets/everydaycodings/internship-opportunities-dataset
+- Claimed provenance: "Data is scraped from the website https://internshala.com".
+- Verdict: **NOT APPROVED**. Direct Internshala scrape; P01 conflict; CC0 cannot legalise source-ToS-violating/third-party content.
+
+### P04-D03 Kaggle bringeshchowdavarapu/datascience-interns-in-internshala-2024 (CC0)
+- Official page: https://www.kaggle.com/datasets/bringeshchowdavarapu/datascience-interns-in-internshala-2024
+- Provenance: Internshala implied by title; method/source details not fully documented.
+- Verdict: **NOT APPROVED**. Unverified Internshala-derived provenance + P01 conflict.
+
+### P04-D04 Kaggle deepakkumar9615/indian-engineering-internship-skills-dataset-2026 (CC0)
+- Official page: https://www.kaggle.com/datasets/deepakkumar9615/indian-engineering-internship-skills-dataset-2026
+- Provenance: "collected from Indian internship postings"; no specific source/URLs/method/permission.
+- Verdict: **NOT APPROVED**. Source undisclosed; cannot verify rights, PII absence, or ToS compliance.
+
+### P04-D05 Kaggle sumitdon/internshala-internships (CC0)
+- Official page: https://www.kaggle.com/datasets/sumitdon/internshala-internships
+- Provenance: scraped Internshala internships; scraper repo referenced.
+- Verdict: **NOT APPROVED**. Direct Internshala scrape; P01 conflict.
+
+### P04-D06 Kaggle vivekkapri/internship-company-india (CC0)
+- Official page: https://www.kaggle.com/datasets/vivekkapri/internship-company-india
+- Provenance: scraped via Playwright from public internship listings; company-level records.
+- Verdict: **NOT APPROVED**. Unspecified sources/ToS; not internship-listing field-complete for Phase 2.
+
+### P04-D07 HF mxnce/internships / Headcount Labs internships snapshot (ODbL 1.0)
+- Official page: https://huggingface.co/datasets/mxnce/internships
+- README/raw: https://huggingface.co/datasets/mxnce/internships/raw/main/README.md
+- Provenance: Headcount Labs global snapshot (2026-10-19) from employers' public hiring systems/ATS/careers pages/public government job exchanges; 150,057 rows total; 3,863 in India (2.6%); posting URLs included; no job description text. Card states only postings whose source terms allow redistribution are included.
+- Licence: ODbL 1.0 (DbCL stated for own values); job description/employer content not licensed by publisher.
+- Verdict: **NOT APPROVED** (conditional licence framework only). Upstream per-source redistribution permission is not independently verifiable here; ODbL share-alike/attribution/keep-open obligations require legal review; employer content rights remain; schema not Phase-2-complete (no descriptions; India subset small/not verified as Indian internships with required fields).
+
+### P04-D08 HF logiover/internshala-scraper-sample-data (CC BY 4.0)
+- Official page: https://huggingface.co/datasets/logiover/internshala-scraper-sample-data
+- README/raw: https://huggingface.co/datasets/logiover/internshala-scraper-sample-data/raw/main/README.md
+- Provenance: Apify sample scraped from Internshala.com (50 rows); card warns source websites retain own terms of service.
+- Verdict: **NOT APPROVED**. Internshala-scraped; P01 conflict; CC-BY cannot override source rights.
+
+### P04-D09 HF ShaikFayaz042/indian-tech-career-intelligence-2026 (MIT) [excluded]
+- Official page: https://huggingface.co/datasets/ShaikFayaz042/indian-tech-career-intelligence-2026
+- Provenance: aggregated from public career sources/platforms/portals/open datasets; no source list.
+- Verdict: **NOT APPROVED / EXCLUDED**. Undisclosed multi-source provenance; rights unverifiable.
+
+### P04-D10 data.gov.in (GODL portal) [no matching dataset]
+- Official portal: https://www.data.gov.in/ ; GODL: https://www.data.gov.in/Godl
+- Observation: inspected NCS catalog is aggregate employment statistics, not internship listings with required fields. No specific GODL-licensed Indian internship listing dataset identified.
+- Verdict: **NOT APPROVED**. No suitable dataset identified; any future candidate requires per-dataset GODL/licence + provenance + field verification.
+
+## Conclusion
+- Verified permissions: **NONE**.
+- Conditionally permissible but not cleared: **NONE for collection** (D07/D10 require further verification and are not approved).
+- Not approved/blocked: **D01-D06, D08-D09** (and D07/D10 not approved).
+- P04 remains **NOT_VERIFIED** and **collection_allowed=NO**.
