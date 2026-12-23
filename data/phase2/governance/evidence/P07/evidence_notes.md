@@ -23,5 +23,10 @@ Checked: 2026-12-22. Verification status: **NOT_VERIFIED**. Collection allowed: 
 ## Written permission / institutional approval required
 Informed consent from every participant (plus verifiable parent/guardian consent for participants who are children under section 9) and signed institutional ethics/IRB approval **before** distributing the consent form or collecting any profile.
 
+## Pre-submission package (2026-12-23)
+- Prepared ethics pre-submission draft package for guide/committee review: `data/phase2/governance/ethics_presubmission_p07/` (README, template gap analysis, research protocol, participant information sheet, data protection/handling SOP, institutional ethics submission checklist).
+- Package is draft-only: no ethics approval claimed, no consent forms distributed, no participant data collected.
+- Existing consent/ethics templates remain unapproved and contain placeholders/TBD fields to be completed by authorised institutional personnel.
+
 ## Remaining uncertainties
 Final institutional approval of consent text; age distribution of participants; whether recommendation outputs count as decisions specific to a Data Principal; retention period and DPO/contact details.
