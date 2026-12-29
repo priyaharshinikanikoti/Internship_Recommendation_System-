@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="InternMatch AI - ML-Based Internship Recommendation System for predictive decision support." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>InternMatch AI | Internship Recommendation System</title>
+  </head>
+  <body>
+    <script id="file-open-redirect">
+      // When this source file is opened directly (double-click from folder, file:// or preview protocol),
+      // open the self-contained build in dist/ instead of raw Vite source files.
+      // During `npm run dev` (http:// or https://), or when already viewing dist/index.html, this does not run.
+      if (
+        (window.location.protocol === 'file:' || window.location.protocol === 'oc-preview:') &&
+        !window.location.pathname.replace(/\\/g, '/').endsWith('/dist/index.html')
+      ) {
+        window.location.replace('./dist/index.html' + (window.location.hash || ''));
+      }
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
